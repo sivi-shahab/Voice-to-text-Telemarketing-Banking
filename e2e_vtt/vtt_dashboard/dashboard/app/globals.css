@@ -1,0 +1,148 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Bank Mega – mode terang */
+  --background: #ffffff;
+  --foreground: #1f1f1f;
+
+  --card: #ffffff;
+  --card-foreground: #1f1f1f;
+
+  --popover: #ffffff;
+  --popover-foreground: #1f1f1f;
+
+  --primary: #E25826;               /* orange */
+  --primary-foreground: #ffffff;
+
+  --secondary: #f6f6f6;
+  --secondary-foreground: #1f1f1f;
+
+  --muted: #f1f1f1;
+  --muted-foreground: #6b7280;
+
+  --accent: #FFC20E;                /* yellow */
+  --accent-foreground: #1f1f1f;
+
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+
+  --border: #e5e7eb;
+  --input: #e5e7eb;
+  --ring: #E25826;
+
+  --chart-1: #E25826;
+  --chart-2: #FFC20E;
+  --chart-3: #3A3A3C;
+  --chart-4: #939598;
+  --chart-5: #ffd166;
+
+  --radius: 0.5rem;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1f1f1f;
+  --sidebar-primary: #E25826;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #FFC20E;
+  --sidebar-accent-foreground: #1f1f1f;
+  --sidebar-border: #e5e7eb;
+  --sidebar-ring: #E25826;
+}
+
+.dark {
+  /* Bank Mega – mode gelap (netral dengan aksen brand) */
+  --background: #0e0f11;
+  --foreground: #e9e9e9;
+
+  --card: #15171a;
+  --card-foreground: #e9e9e9;
+
+  --popover: #15171a;
+  --popover-foreground: #e9e9e9;
+
+  --primary: #FF6A2E;               /* orange sedikit lebih terang di dark */
+  --primary-foreground: #0e0f11;
+
+  --secondary: #1b1e22;
+  --secondary-foreground: #cfd3d8;
+
+  --muted: #1a1d21;
+  --muted-foreground: #9aa1aa;
+
+  --accent: #FFD23C;                /* yellow sedikit lebih terang di dark */
+  --accent-foreground: #0e0f11;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #0e0f11;
+
+  --border: #2a2f36;
+  --input: #2a2f36;
+  --ring: #FF6A2E;
+
+  --chart-1: #FF6A2E;
+  --chart-2: #FFD23C;
+  --chart-3: #e9e9e9;
+  --chart-4: #9aa1aa;
+  --chart-5: #939598;
+
+  --sidebar: #111317;
+  --sidebar-foreground: #e9e9e9;
+  --sidebar-primary: #FF6A2E;
+  --sidebar-primary-foreground: #0e0f11;
+  --sidebar-accent: #FFD23C;
+  --sidebar-accent-foreground: #0e0f11;
+  --sidebar-border: #2a2f36;
+  --sidebar-ring: #FF6A2E;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
